@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Store | Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        <i class="fas fa-store"></i> TechNova
+    </a>
+
+    <nav class="navbar">
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="header-icons">
+
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </a>
+
+        <button id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="hamburger" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Smart Shopping <br> Starts Here</h1>
+
+        <p>
+            Discover premium electronics, accessories and gadgets
+            at unbeatable prices with fast delivery and secure shopping.
+        </p>
+
+        <a href="products.html" class="btn">
+            Shop Now
+        </a>
+
+        <a href="#featured" class="btn btn-outline">
+            Explore
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/hero.jpg" alt="Hero Banner">
+    </div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <h2 class="section-title">Why Choose TechNova?</h2>
+
+    <div class="feature-container">
+
+        <div class="feature-card">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Free Shipping</h3>
+            <p>Free delivery on orders above ₹999.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-lock"></i>
+            <h3>Secure Payment</h3>
+            <p>100% safe and encrypted transactions.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-headset"></i>
+            <h3>24×7 Support</h3>
+            <p>Customer assistance whenever you need.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-undo"></i>
+            <h3>Easy Returns</h3>
+            <p>7-day hassle-free replacement policy.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="featured" id="featured">
+
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="images/product1.jpg" alt="Laptop">
+            <h3>Gaming Laptop</h3>
+            <p>High-performance laptop for professionals.</p>
+            <span>₹79,999</span>
+            <button class="btn add-to-cart" data-id="gaming-laptop" data-name="Gaming Laptop" data-price="79999">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/product2.jpg" alt="Headphones">
+            <h3>Wireless Headphones</h3>
+            <p>Crystal clear sound with noise cancellation.</p>
+            <span>₹4,999</span>
+            <button class="btn add-to-cart" data-id="wireless-headphones" data-name="Wireless Headphones" data-price="4999">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="images/product3.jpg" alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p>Fitness tracking with AMOLED display.</p>
+            <span>₹8,999</span>
+            <button class="btn add-to-cart" data-id="smart-watch" data-name="Smart Watch" data-price="8999">Add to Cart</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <h2 class="section-title">Shop By Category</h2>
+
+    <div class="category-container">
+
+        <a href="products.html?filter=laptop" class="category-card">
+            <i class="fas fa-laptop"></i>
+            <h3>Laptops</h3>
+        </a>
+
+        <a href="products.html?filter=mobile" class="category-card">
+            <i class="fas fa-mobile-screen"></i>
+            <h3>Phones</h3>
+        </a>
+
+        <a href="products.html?filter=accessory" class="category-card">
+            <i class="fas fa-headphones"></i>
+            <h3>Accessories</h3>
+        </a>
+
+        <a href="products.html?filter=tablet" class="category-card">
+            <i class="fas fa-tablet-alt"></i>
+            <h3>Tablets</h3>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+    <div class="about-image">
+        <img src="images/about.png" alt="About Store">
+    </div>
+
+    <div class="about-content">
+
+        <h2>About TechNova</h2>
+
+        <p>
+            TechNova Store is your trusted online destination
+            for premium electronics and smart gadgets.
+            We focus on quality products, affordable prices,
+            and excellent customer service.
+        </p>
+
+        <a href="products.html" class="btn">
+            Browse Products
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <h2 class="section-title">
+        Customer Reviews
+    </h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+            <p>
+                "Excellent quality products and fast delivery."
+            </p>
+            <h4>— Rahul Sharma</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Amazing customer support and genuine products."
+            </p>
+            <h4>— Priya Verma</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "Highly recommended for electronics shopping."
+            </p>
+            <h4>— Aman Gupta</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <h2>Subscribe to Our Newsletter</h2>
+
+    <p>
+        Receive updates on new arrivals and exclusive offers.
+    </p>
+
+    <form>
+
+        <input
+            type="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <button class="btn">
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>TechNova Store</h3>
+
+            <p>
+                Your trusted destination for electronics,
+                gadgets and accessories.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div>
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © <span id="year"></span> TechNova Store. All Rights Reserved.
+    </p>
+
+</footer>
+
+<button id="topBtn">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>

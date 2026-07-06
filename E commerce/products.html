@@ -1,0 +1,427 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Store | Products</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        <i class="fas fa-store"></i> TechNova
+    </a>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-icons">
+
+        <a href="cart.html" class="cart-link" aria-label="View cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </a>
+
+        <button id="theme-toggle" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="hamburger" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- Page Title -->
+
+<section class="page-title">
+
+    <h1>Our Products</h1>
+
+    <p>
+        Browse our latest collection of premium electronics and accessories.
+    </p>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-section">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search products..."
+    >
+
+</section>
+
+<!-- Category Filter -->
+
+<section class="filters">
+
+    <button class="filter-btn active" data-filter="all">All</button>
+
+    <button class="filter-btn" data-filter="laptop">Laptops</button>
+
+    <button class="filter-btn" data-filter="mobile">Phones</button>
+
+    <button class="filter-btn" data-filter="tablet">Tablets</button>
+
+    <button class="filter-btn" data-filter="accessory">Accessories</button>
+
+    <button class="filter-btn" data-filter="watch">Watches</button>
+
+</section>
+
+<!-- Products -->
+
+<section class="products-grid">
+
+    <div class="menu-card laptop">
+
+        <img src="images/product1.jpg" alt="Gaming Laptop">
+
+        <h3>Gaming Laptop</h3>
+
+        <p>Intel i7 | 16GB RAM | RTX Graphics</p>
+
+        <div class="price">₹79,999</div>
+
+        <button class="btn add-to-cart" data-id="gaming-laptop" data-name="Gaming Laptop" data-price="79999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card mobile">
+
+        <img src="images/product2.jpg" alt="Smartphone">
+
+        <h3>Premium Smartphone</h3>
+
+        <p>AMOLED Display | 5G | 256GB Storage</p>
+
+        <div class="price">₹54,999</div>
+
+        <button class="btn add-to-cart" data-id="premium-smartphone" data-name="Premium Smartphone" data-price="54999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card accessory">
+
+        <img src="images/product3.jpg" alt="Headphones">
+
+        <h3>Wireless Headphones</h3>
+
+        <p>Noise Cancellation | 40Hr Battery</p>
+
+        <div class="price">₹4,999</div>
+
+        <button class="btn add-to-cart" data-id="wireless-headphones" data-name="Wireless Headphones" data-price="4999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card watch">
+
+        <img src="images/product4.jpg" alt="Smart Watch">
+
+        <h3>Smart Watch</h3>
+
+        <p>Fitness Tracking | AMOLED Display</p>
+
+        <div class="price">₹8,999</div>
+
+        <button class="btn add-to-cart" data-id="smart-watch" data-name="Smart Watch" data-price="8999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card laptop">
+
+        <img src="images/product5.jpg" alt="Ultrabook">
+
+        <h3>Ultrabook Laptop</h3>
+
+        <p>Lightweight | SSD | Long Battery Life</p>
+
+        <div class="price">₹69,999</div>
+
+        <button class="btn add-to-cart" data-id="ultrabook-laptop" data-name="Ultrabook Laptop" data-price="69999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card accessory">
+
+        <img src="images/product6.jpg" alt="Bluetooth Speaker">
+
+        <h3>Bluetooth Speaker</h3>
+
+        <p>Portable | Waterproof | Powerful Bass</p>
+
+        <div class="price">₹3,499</div>
+
+        <button class="btn add-to-cart" data-id="bluetooth-speaker" data-name="Bluetooth Speaker" data-price="3499">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card mobile">
+
+        <img src="images/product7.jpg" alt="Samsung Galaxy S24">
+
+        <h3>Samsung Galaxy S24</h3>
+
+        <p>AI Camera | 256GB | Snapdragon Power</p>
+
+        <div class="price">₹74,999</div>
+
+        <button class="btn add-to-cart" data-id="samsung-galaxy-s24" data-name="Samsung Galaxy S24" data-price="74999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card mobile">
+
+        <img src="images/product8.jpg" alt="iPhone 15 Pro">
+
+        <h3>iPhone 15 Pro</h3>
+
+        <p>Titanium Design | 128GB | Pro Camera</p>
+
+        <div class="price">₹1,34,999</div>
+
+        <button class="btn add-to-cart" data-id="iphone-15-pro" data-name="iPhone 15 Pro" data-price="134999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card mobile">
+
+        <img src="images/product9.jpg" alt="OnePlus 12">
+
+        <h3>OnePlus 12</h3>
+
+        <p>120Hz AMOLED | 16GB RAM | 512GB</p>
+
+        <div class="price">₹64,999</div>
+
+        <button class="btn add-to-cart" data-id="oneplus-12" data-name="OnePlus 12" data-price="64999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card tablet">
+
+        <img src="images/product10.jpg" alt="Galaxy Tab S9 Plus">
+
+        <h3>Galaxy Tab S9 Plus</h3>
+
+        <p>Super AMOLED | S Pen Included | 256GB</p>
+
+        <div class="price">₹79,999</div>
+
+        <button class="btn add-to-cart" data-id="galaxy-tab-s9-plus" data-name="Galaxy Tab S9 Plus" data-price="79999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card tablet">
+
+        <img src="images/product11.jpg" alt="iPad Air M2">
+
+        <h3>iPad Air M2</h3>
+
+        <p>Apple M2 Chip | 11-inch Display | 128GB</p>
+
+        <div class="price">₹59,900</div>
+
+        <button class="btn add-to-cart" data-id="ipad-air-m2" data-name="iPad Air M2" data-price="59900">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card laptop">
+
+        <img src="images/product12.jpg" alt="MacBook Air M2">
+
+        <h3>MacBook Air M2</h3>
+
+        <p>Lightweight | 13.6-inch | 16GB RAM</p>
+
+        <div class="price">₹1,09,999</div>
+
+        <button class="btn add-to-cart" data-id="macbook-air-m2" data-name="MacBook Air M2" data-price="109999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card laptop">
+
+        <img src="images/product13.jpg" alt="Dell XPS 13">
+
+        <h3>Dell XPS 13</h3>
+
+        <p>InfinityEdge Display | Intel Core i7</p>
+
+        <div class="price">₹1,19,990</div>
+
+        <button class="btn add-to-cart" data-id="dell-xps-13" data-name="Dell XPS 13" data-price="119990">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card accessory">
+
+        <img src="images/product14.jpg" alt="JBL Party Speaker">
+
+        <h3>JBL Party Speaker</h3>
+
+        <p>Deep Bass | 12Hr Battery | Wireless</p>
+
+        <div class="price">₹12,999</div>
+
+        <button class="btn add-to-cart" data-id="jbl-party-speaker" data-name="JBL Party Speaker" data-price="12999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card accessory">
+
+        <img src="images/product15.jpg" alt="Sony Portable Speaker">
+
+        <h3>Sony Portable Speaker</h3>
+
+        <p>360 Reality Audio | IP67 Waterproof</p>
+
+        <div class="price">₹9,499</div>
+
+        <button class="btn add-to-cart" data-id="sony-portable-speaker" data-name="Sony Portable Speaker" data-price="9499">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card watch">
+
+        <img src="images/product16.jpg" alt="Apple Watch Series 9">
+
+        <h3>Apple Watch Series 9</h3>
+
+        <p>Health Tracking | ECG | Always-On Display</p>
+
+        <div class="price">₹45,999</div>
+
+        <button class="btn add-to-cart" data-id="apple-watch-series-9" data-name="Apple Watch Series 9" data-price="45999">Add to Cart</button>
+
+    </div>
+
+    <div class="menu-card watch">
+
+        <img src="images/product17.jpg" alt="Garmin Forerunner 255">
+
+        <h3>Garmin Forerunner 255</h3>
+
+        <p>GPS Running Watch | AMOLED | 7 Days Battery</p>
+
+        <div class="price">₹24,999</div>
+
+        <button class="btn add-to-cart" data-id="garmin-forerunner-255" data-name="Garmin Forerunner 255" data-price="24999">Add to Cart</button>
+
+    </div>
+
+</section>
+
+<!-- Newsletter -->
+
+<section class="newsletter">
+
+    <h2>Stay Updated</h2>
+
+    <p>Subscribe to receive the latest offers and product updates.</p>
+
+    <form>
+
+        <input
+            type="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <button class="btn">
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>TechNova Store</h3>
+
+            <p>
+                Premium gadgets, electronics and accessories
+                at affordable prices.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div>
+
+            <h3>Follow Us</h3>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © <span id="year"></span> TechNova Store. All Rights Reserved.
+    </p>
+
+</footer>
+
+<button id="topBtn">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
